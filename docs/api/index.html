@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>API Reference | SkyHost</title>
+    <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>SkyHost Docs</h2>
+        <ul>
+            <li><a href="../index.html">Обзор</a></li>
+            <li><a href="../getting-started/index.html">Быстрый старт</a></li>
+            <li><a href="../guides/index.html">Руководства</a></li>
+            <li><a href="index.html" class="active">API Reference</a></li>
+            <li><a href="auth.html">Авторизация</a></li>
+        </ul>
+    </nav>
+    <main class="content">
+        <h1>SkyHost API</h1>
+        <p>REST API для управления ресурсами SkyHost. Все запросы должны быть отправлены на базовый URL: <code>https://api.skyhost.example/v1</code></p>
+        
+        <h2>Пример запроса: Получить список VM</h2>
+        <pre><code>GET /v1/instances
+Authorization: Bearer YOUR_TOKEN
+Content-Type: application/json</code></pre>
+
+        <h2>Пример ответа (JSON)</h2>
+        <pre><code>{
+  "instances": [
+    {
+      "id": "vm-12345",
+      "name": "web-server",
+      "status": "RUNNING",
+      "ip_address": "192.168.1.100"
+    }
+  ]
+}</code></pre>
+        
+        <a href="auth.html" class="btn">Как получить токен? →</a>
+    </main>
+</body>
+</html>
