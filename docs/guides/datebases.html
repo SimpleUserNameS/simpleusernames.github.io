@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Базы данных | SkyHost</title>
+    <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>SkyHost Docs</h2>
+        <ul>
+            <li><a href="../index.html">Обзор</a></li>
+            <li><a href="../getting-started/index.html">Быстрый старт</a></li>
+            <li><a href="index.html">Руководства</a></li>
+            <li><a href="virtual-machines.html">Виртуальные машины</a></li>
+            <li><a href="networking.html">Сети</a></li>
+            <li><a href="databases.html" class="active">Базы данных</a></li>
+            <li><a href="../api/index.html">API Reference</a></li>
+        </ul>
+    </nav>
+    <main class="content">
+        <h1>Управляемые базы данных</h1>
+        <p>Забудьте о ручной настройке репликации и бэкапов. SkyHost берет администрирование баз данных на себя.</p>
+        
+        <h2>Поддерживаемые СУБД</h2>
+        <ul>
+            <li><strong>PostgreSQL</strong> — реляционная база данных с открытым исходным кодом.</li>
+            <li><strong>MySQL</strong> — популярная СУБД для веб-приложений.</li>
+            <li><strong>Redis</strong> — in-memory хранилище для кэширования.</li>
+        </ul>
+
+        <h2>Создание кластера</h2>
+        <pre><code>skyhost db create --engine postgresql --version 15 --cpu 2 --ram 8</code></pre>
+    </main>
+</body>
+</html>
