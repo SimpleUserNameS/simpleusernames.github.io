@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Авторизация | SkyHost</title>
+    <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>SkyHost Docs</h2>
+        <ul>
+            <li><a href="../index.html">Обзор</a></li>
+            <li><a href="../getting-started/index.html">Быстрый старт</a></li>
+            <li><a href="../guides/index.html">Руководства</a></li>
+            <li><a href="index.html">API Reference</a></li>
+            <li><a href="auth.html" class="active">Авторизация</a></li>
+        </ul>
+    </nav>
+    <main class="content">
+        <h1>Авторизация в API</h1>
+        <p>Для доступа к API SkyHost вам потребуется токен (Bearer Token).</p>
+        
+        <h2>Как получить токен</h2>
+        <p>Токен можно сгенерировать в консоли управления SkyHost в разделе "Настройки профиля". Токен выглядит так:</p>
+        <pre><code>eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ</code></pre>
+
+        <h2>Использование токена</h2>
+        <p>Передавайте токен в заголовке <code>Authorization</code> при каждом запросе:</p>
+        <pre><code>Authorization: Bearer eyJhbGciOiJIUzI1Ni...</code></pre>
+    </main>
+</body>
+</html>
