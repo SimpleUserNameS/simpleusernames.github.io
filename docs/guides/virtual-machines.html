@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Виртуальные машины | SkyHost</title>
+    <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>SkyHost Docs</h2>
+        <ul>
+            <li><a href="../index.html">Обзор</a></li>
+            <li><a href="../getting-started/index.html">Быстрый старт</a></li>
+            <li><a href="index.html">Руководства</a></li>
+            <li><a href="virtual-machines.html" class="active">Виртуальные машины</a></li>
+            <li><a href="networking.html">Сети</a></li>
+            <li><a href="../api/index.html">API Reference</a></li>
+        </ul>
+    </nav>
+    <main class="content">
+        <h1>Виртуальные машины</h1>
+        <p>Виртуальные машины (VM) в SkyHost предоставляют масштабируемые вычислительные ресурсы. Вы можете выбрать одну из готовых конфигураций или настроить сервер под свои нужды.</p>
+        
+        <h2>Доступные конфигурации</h2>
+        <table>
+            <tr><th>Название</th><th>vCPU</th><th>RAM</th><th>Цена (в час)</th></tr>
+            <tr><td>Nano</td><td>1</td><td>1 GB</td><td>0.5 у.е.</td></tr>
+            <tr><td>Micro</td><td>2</td><td>4 GB</td><td>1.2 у.е.</td></tr>
+            <tr><td>Standard</td><td>4</td><td>8 GB</td><td>2.5 у.е.</td></tr>
+            <tr><td>High-CPU</td><td>8</td><td>16 GB</td><td>5.0 у.е.</td></tr>
+        </table>
+
+        <h2>Создание через CLI</h2>
+        <p>Для создания машины используйте следующую команду:</p>
+        <pre><code>skyhost compute instance create \
+  --name web-server \
+  --zone ru-central1-a \
+  --cores 2 \
+  --memory 4 \
+  --image ubuntu-22.04</code></pre>
+    </main>
+</body>
+</html>
