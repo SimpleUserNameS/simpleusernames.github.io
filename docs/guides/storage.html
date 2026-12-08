@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Хранилище | SkyHost</title>
+    <link rel="stylesheet" href="../assets/css/docs.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <h2>SkyHost Docs</h2>
+        <ul>
+            <li><a href="../index.html">Обзор</a></li>
+            <li><a href="../getting-started/index.html">Быстрый старт</a></li>
+            <li><a href="index.html">Руководства</a></li>
+            <li><a href="virtual-machines.html">Виртуальные машины</a></li>
+            <li><a href="networking.html">Сети</a></li>
+            <li><a href="storage.html" class="active">Хранилище</a></li>
+            <li><a href="../api/index.html">API Reference</a></li>
+        </ul>
+    </nav>
+    <main class="content">
+        <h1>Блочное хранилище (SSD)</h1>
+        <p>SkyHost предлагает высокопроизводительные SSD-диски для ваших виртуальных машин. Вы можете подключать и отключать диски на лету без перезагрузки сервера.</p>
+        
+        <h2>Создание диска</h2>
+        <p>Используйте эту команду, чтобы создать диск объемом 100 ГБ:</p>
+        <pre><code>skyhost storage disk create --name my-data --size 100GB --type ssd</code></pre>
+
+        <h2>Снапшоты и бэкапы</h2>
+        <p>Регулярно создавайте снапшоты для защиты данных. Снапшот — это мгновенная копия состояния диска.</p>
+    </main>
+</body>
+</html>
